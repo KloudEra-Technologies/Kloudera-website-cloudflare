@@ -593,9 +593,10 @@ export const knowledgeBase: KnowledgeTopic[] = [
       "statusneo",
       "sit pune",
       "symbiosis",
+      "pvr",
     ],
-    patterns: [/client/i, /customer/i, /portfolio/i, /case stud/i, /indiacapital/i, /gleeds/i, /statusneo/i, /sit pune/i],
-    reply: `**KloudEra Enterprise Clientele & Case Studies:**\n\n• **IndiaCapital (FinTech):** Hardened hybrid cloud infrastructure and 24/7 security perimeter defense.\n• **Fin Chikitsak (FinTech):** Comprehensive financial wellness and advisory platform infrastructure.\n• **Gleeds (Construction Consultancy):** Global infrastructure consultancy IT governance, cloud migration, and VAPT audits.\n• **StatusNeo (MNC IT):** High-availability DevOps pipelines and multi-cloud governance.\n• **SIT Pune - Symbiosis (Academic Institution):** Academic datacenter security and advanced computing setups.\n• **Confidential Fortune 500 Enterprises:** Ongoing 24/7 SOC surveillance.`,
+    patterns: [/client/i, /customer/i, /portfolio/i, /case stud/i, /indiacapital/i, /gleeds/i, /statusneo/i, /sit pune/i, /\bpvr\b/i],
+    reply: `**KloudEra Enterprise Clientele & Case Studies:**\n\n• **IndiaCapital (FinTech):** Hardened hybrid cloud infrastructure and 24/7 security perimeter defense.\n• **Fin Chikitsak (FinTech):** Comprehensive financial wellness and advisory platform infrastructure.\n• **Gleeds (Construction Consultancy):** Global infrastructure consultancy IT governance, cloud migration, and VAPT audits.\n• **StatusNeo (MNC IT):** High-availability DevOps pipelines and multi-cloud governance.\n• **SIT Pune - Symbiosis (Academic Institution):** Academic datacenter security and advanced computing setups.\n• **PVR (Entertainment & Media):** Enterprise cloud infrastructure and resilient security operations.\n• **Confidential Fortune 500 Enterprises:** Ongoing 24/7 SOC surveillance.`,
     links: [
       { label: "Explore Clienteles Page", href: "/clienteles" },
       { label: "Read Achievements", href: "/achievements" },

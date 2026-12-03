@@ -396,6 +396,13 @@ export const clienteles = [
     body: "Premier engineering and technological research institute.",
     logo: "/logos/sitpune.jpg",
   },
+  {
+    name: "PVR",
+    sector: "Entertainment & Media",
+    tag: "CINEMA & HOSPITALITY",
+    body: "India's largest film exhibition and multiplex entertainment enterprise.",
+    logo: "/logos/pvr.png",
+  },
 ];
 
 export const complianceStandards = [

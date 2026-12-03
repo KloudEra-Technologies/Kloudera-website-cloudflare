@@ -13,13 +13,13 @@ export const Route = createFileRoute("/clienteles")({
       {
         name: "description",
         content:
-          "KloudEra serves leading financial, IT, construction and educational organizations including IndiaCapital, gleeds, StatusNeo and SIT Pune.",
+          "KloudEra serves leading financial, IT, construction, entertainment and educational organizations including IndiaCapital, gleeds, StatusNeo, SIT Pune and PVR.",
       },
       { property: "og:title", content: "KloudEra Clienteles" },
       {
         property: "og:description",
         content:
-          "Trusted engineering and security partner for finance, IT, construction and education.",
+          "Trusted engineering and security partner for finance, IT, construction, entertainment and education.",
       },
     ],
   }),

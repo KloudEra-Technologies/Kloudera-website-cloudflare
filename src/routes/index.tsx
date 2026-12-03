@@ -319,7 +319,7 @@ function Home() {
       <Section
         kicker="Our Clienteles"
         title="Trusted Across Regulated Industries"
-        description="Engineered for industry-leading financial, IT, construction, and educational enterprises."
+        description="Engineered for industry-leading financial, IT, construction, entertainment, and educational enterprises."
         action={
           <Link
             to="/clienteles"
