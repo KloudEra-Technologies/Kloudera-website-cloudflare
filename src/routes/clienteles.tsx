@@ -13,13 +13,13 @@ export const Route = createFileRoute("/clienteles")({
       {
         name: "description",
         content:
-          "KloudEra serves leading financial, IT, construction, entertainment and educational organizations including IndiaCapital, gleeds, StatusNeo, SIT Pune and PVR.",
+          "KloudEra serves leading financial, stock advisory, IT, construction, entertainment and educational organizations including IndiaCapital, gleeds, StatusNeo, SIT Pune, PVR and Univest.",
       },
       { property: "og:title", content: "KloudEra Clienteles" },
       {
         property: "og:description",
         content:
-          "Trusted engineering and security partner for finance, IT, construction, entertainment and education.",
+          "Trusted engineering and security partner for finance, stock markets, IT, construction, entertainment and education.",
       },
     ],
   }),
@@ -58,7 +58,7 @@ function Clienteles() {
                     {c.sector}
                   </span>
                 </div>
-                <p className="mt-5 font-mono text-[10px] tracking-[0.22em] text-accent uppercase">
+                <p className="mt-5 font-mono text-[10px] tracking-[0.22em] text-primary/80 uppercase">
                   {c.tag}
                 </p>
                 <h2 className="mt-2 text-lg font-semibold">{c.name}</h2>

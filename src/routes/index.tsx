@@ -341,7 +341,7 @@ function Home() {
                     src={c.logo}
                     alt={`${c.name} logo`}
                     loading="lazy"
-                    className="max-h-10 w-auto object-contain"
+                    className="max-h-10 max-w-[145px] w-auto object-contain"
                   />
                 ) : (
                   <span className="text-base font-bold tracking-wide">{c.name}</span>

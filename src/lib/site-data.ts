@@ -403,6 +403,13 @@ export const clienteles = [
     body: "India's largest film exhibition and multiplex entertainment enterprise.",
     logo: "/logos/pvr.png",
   },
+  {
+    name: "Univest",
+    sector: "Stock Market & Advisory",
+    tag: "STOCK BROKING & WEALTH TECH",
+    body: "SEBI-registered stock market advisory, equity research, and trading platform.",
+    logo: "/logos/univest.webp",
+  },
 ];
 
 export const complianceStandards = [
