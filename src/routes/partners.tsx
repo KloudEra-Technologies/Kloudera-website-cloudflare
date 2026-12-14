@@ -53,11 +53,13 @@ function Partners() {
             <Reveal key={s.name} delay={i * 0.05}>
               <GlassCard className="h-full">
                 <div className="grid h-16 place-items-center">
-                  <Logo
-                    src={logoFor(s.name)}
-                    name={s.name}
-                    className="max-h-12 max-w-[130px]"
-                  />
+                  <div className="grid h-14 w-full max-w-[165px] place-items-center rounded-xl bg-white/95 px-4 py-2.5 shadow-sm">
+                    <Logo
+                      src={logoFor(s.name)}
+                      name={s.name}
+                      className="max-h-9 max-w-[125px]"
+                    />
+                  </div>
                 </div>
                 <p className="mt-5 font-mono text-[10px] tracking-[0.22em] text-primary/90 uppercase">
                   System Partner
@@ -80,12 +82,14 @@ function Partners() {
             <Reveal key={p.name} delay={Math.min(i, 20) * 0.015}>
               <div className="glass glass-hover group grid h-28 place-items-center rounded-2xl p-4">
                 <div className="relative z-[2] flex flex-col items-center gap-2">
-                  <Logo
-                    src={p.logo}
-                    name={p.name}
-                    className="max-h-9 max-w-[100px] opacity-85 transition-opacity group-hover:opacity-100"
-                  />
-                  <span className="text-center text-[11px] text-muted-foreground">
+                  <div className="grid h-14 w-[144px] place-items-center rounded-xl bg-white/95 px-4 py-2.5 shadow-sm transition-transform duration-200 group-hover:scale-[1.03]">
+                    <Logo
+                      src={p.logo}
+                      name={p.name}
+                      className="max-h-8 max-w-[104px]"
+                    />
+                  </div>
+                  <span className="text-center text-[11px] font-medium text-muted-foreground group-hover:text-foreground transition-colors">
                     {p.name}
                   </span>
                 </div>

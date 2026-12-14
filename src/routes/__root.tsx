@@ -167,7 +167,7 @@ function RootComponent() {
       <div className="relative min-h-screen overflow-x-clip">
         <div className="pointer-events-none fixed inset-0 -z-20">
           <Ferrofluid
-            colors={["#ffffff", "#cccccc", "#888888"]}
+            colors={["#38bdf8", "#0284c7", "#6366f1"]}
             speed={0.15}
             scale={1.2}
             turbulence={0.5}
@@ -177,7 +177,7 @@ function RootComponent() {
             shimmer={0.5}
             glow={1}
             flowDirection="down"
-            opacity={0.25}
+            opacity={0.28}
             mouseInteraction={true}
             mouseStrength={0.5}
             mouseRadius={0.3}

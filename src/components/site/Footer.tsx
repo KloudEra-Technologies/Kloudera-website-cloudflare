@@ -32,7 +32,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   aria-label={`KloudEra on ${s.name}`}
                   title={`KloudEra on ${s.name}`}
-                  className="flex size-9 items-center justify-center rounded-xl border border-border/70 bg-background/50 text-muted-foreground backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/50 hover:bg-primary/10 hover:text-primary hover:shadow-[0_0_15px_-3px_rgba(59,130,246,0.3)]"
+                  className="flex size-9 items-center justify-center rounded-xl border border-border/70 bg-background/50 text-foreground/90 backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/60 hover:bg-primary/15 hover:shadow-[0_0_16px_-3px_rgba(56,189,248,0.45)]"
                 >
                   <SocialIcon name={s.name} className="size-4" />
                 </a>
@@ -92,7 +92,7 @@ export function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`KloudEra on ${s.name}`}
-                    className="inline-flex items-center gap-2 rounded-lg border border-border/70 bg-background/60 px-3 py-1.5 text-xs text-muted-foreground transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/50 hover:bg-primary/10 hover:text-primary hover:shadow-[0_0_12px_-3px_rgba(59,130,246,0.25)]"
+                    className="inline-flex items-center gap-2 rounded-lg border border-border/70 bg-background/60 px-3 py-1.5 text-xs text-foreground/85 transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/60 hover:bg-primary/15 hover:text-foreground hover:shadow-[0_0_14px_-3px_rgba(56,189,248,0.35)]"
                   >
                     <SocialIcon name={s.name} className="size-3.5" />
                     <span className="font-medium">{s.name}</span>
@@ -116,7 +116,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 aria-label={`KloudEra on ${s.name}`}
                 title={`KloudEra on ${s.name}`}
-                className="flex size-7 items-center justify-center rounded-lg border border-border/50 bg-background/40 text-muted-foreground transition-colors hover:border-primary/50 hover:bg-primary/10 hover:text-primary"
+                className="flex size-7 items-center justify-center rounded-lg border border-border/50 bg-background/40 text-foreground/85 transition-all hover:border-primary/60 hover:bg-primary/15 hover:-translate-y-0.5"
               >
                 <SocialIcon name={s.name} className="size-3.5" />
               </a>

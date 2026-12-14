@@ -46,9 +46,13 @@ function Clienteles() {
               <GlassCard className="group h-full min-h-64 p-6 transition-transform duration-300 hover:-translate-y-1">
                 <div className="glass-strong grid h-24 place-items-center rounded-2xl p-4">
                   {c.logo ? (
-                    <Logo src={c.logo} name={c.name} className="max-h-12 max-w-[145px]" />
+                    <Logo
+                      src={c.logo}
+                      name={c.name}
+                      className="max-h-13 max-w-[155px] rounded-xl"
+                    />
                   ) : (
-                    <span className="text-center text-lg font-semibold tracking-tight">
+                    <span className="text-aurora text-center text-xl font-bold tracking-tight">
                       {c.name}
                     </span>
                   )}

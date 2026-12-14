@@ -373,7 +373,7 @@ export const clienteles = [
     sector: "FinTech",
     tag: "FINANCIAL WELLNESS",
     body: "Comprehensive financial wellness and advisory platform.",
-    logo: "",
+    logo: "/logos/fin-chikitsak.png",
   },
   {
     name: "gleeds",

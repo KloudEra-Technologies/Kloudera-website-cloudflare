@@ -98,7 +98,7 @@ function Contact() {
                       href={s.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-xl border border-border/80 bg-background/50 px-3.5 py-2 text-xs font-medium text-muted-foreground transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/50 hover:bg-primary/10 hover:text-primary"
+                      className="inline-flex items-center gap-2 rounded-xl border border-border/80 bg-background/50 px-3.5 py-2 text-xs font-medium text-foreground/90 transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/60 hover:bg-primary/15 hover:text-foreground"
                     >
                       <SocialIcon name={s.name} className="size-4" />
                       <span>{s.name}</span>

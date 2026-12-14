@@ -208,9 +208,11 @@ function Home() {
             {marquee.map((p, i) => (
               <div
                 key={`${p.name}-${i}`}
-                className="glass-strong grid h-24 w-44 shrink-0 place-items-center rounded-2xl p-4"
+                className="glass-strong grid h-24 w-44 shrink-0 place-items-center rounded-2xl p-3"
               >
-                <Logo src={p.logo} name={p.name} className="max-h-10 max-w-[110px]" />
+                <div className="grid h-14 w-full place-items-center rounded-xl bg-white/95 px-4 py-2.5 shadow-sm">
+                  <Logo src={p.logo} name={p.name} className="max-h-8 max-w-[116px]" />
+                </div>
               </div>
             ))}
           </div>
@@ -341,10 +343,10 @@ function Home() {
                     src={c.logo}
                     alt={`${c.name} logo`}
                     loading="lazy"
-                    className="max-h-10 max-w-[145px] w-auto object-contain"
+                    className="max-h-11 max-w-[150px] w-auto rounded-lg object-contain"
                   />
                 ) : (
-                  <span className="text-base font-bold tracking-wide">{c.name}</span>
+                  <span className="text-aurora text-base font-bold tracking-wide">{c.name}</span>
                 )}
                 <span className="rounded-full border border-border/60 px-2.5 py-0.5 text-center font-mono text-[9px] tracking-[0.16em] text-muted-foreground uppercase">
                   {c.sector}
