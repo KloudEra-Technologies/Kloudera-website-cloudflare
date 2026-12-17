@@ -360,7 +360,14 @@ export const achievements = [
   },
 ];
 
-export const clienteles = [
+export const clienteles: {
+  name: string;
+  sector: string;
+  tag: string;
+  body: string;
+  logo: string;
+  logoBg?: "light" | "dark";
+}[] = [
   {
     name: "IndiaCapital",
     sector: "FinTech",
@@ -374,6 +381,7 @@ export const clienteles = [
     tag: "FINANCIAL WELLNESS",
     body: "Comprehensive financial wellness and advisory platform.",
     logo: "/logos/fin-chikitsak.png",
+    logoBg: "light",
   },
   {
     name: "gleeds",
@@ -381,6 +389,7 @@ export const clienteles = [
     tag: "GLOBAL INFRASTRUCTURE",
     body: "International property and construction management consultancy.",
     logo: "/logos/gleeds.jpg",
+    logoBg: "light",
   },
   {
     name: "StatusNeo",
@@ -388,6 +397,7 @@ export const clienteles = [
     tag: "ENTERPRISE IT CONSULTING",
     body: "Global digital transformation and enterprise IT consultancy.",
     logo: "/logos/statusneo.jpg",
+    logoBg: "light",
   },
   {
     name: "SIT PUNE",
@@ -395,6 +405,7 @@ export const clienteles = [
     tag: "EDUCATION & RESEARCH",
     body: "Premier engineering and technological research institute.",
     logo: "/logos/sitpune.jpg",
+    logoBg: "light",
   },
   {
     name: "PVR",
@@ -409,6 +420,58 @@ export const clienteles = [
     tag: "STOCK BROKING & WEALTH TECH",
     body: "SEBI-registered stock market advisory, equity research, and trading platform.",
     logo: "/logos/univest.webp",
+  },
+  {
+    name: "Cybernara",
+    sector: "Cybersecurity & Cloud",
+    tag: "SECURITY & MANAGED IT",
+    body: "Security-first technology, cloud, and managed IT services partner across India, UAE, and Australia.",
+    logo: "/logos/cybernara.svg",
+  },
+  {
+    name: "TechSummit Trainers",
+    sector: "IT & AI Training",
+    tag: "ENTERPRISE UPSKILLING",
+    body: "Industry-led IT, full-stack, cloud, and Agentic AI training institute based in Pune.",
+    logo: "/logos/techsummit.svg",
+    logoBg: "light",
+  },
+  {
+    name: "Bandiz",
+    sector: "Data Privacy & Security",
+    tag: "COMPLIANCE & RISK",
+    body: "Enterprise data privacy, protection, cybersecurity, and AI governance solutions.",
+    logo: "/logos/bandiz.jpg",
+  },
+  {
+    name: "PrimisPro",
+    sector: "Cybersecurity & Infra",
+    tag: "IT & AI INFRASTRUCTURE",
+    body: "AI-driven cybersecurity, compliance consulting, data center, and cloud infrastructure solutions.",
+    logo: "/logos/primispro.png",
+    logoBg: "light",
+  },
+  {
+    name: "CSPathshala",
+    sector: "Cybersecurity EdTech",
+    tag: "ETHICAL HACKING & VAPT",
+    body: "Cybersecurity training platform specializing in ethical hacking, VAPT, and AI-powered security.",
+    logo: "/logos/cspathshala.png",
+  },
+  {
+    name: "Jaish Global Tech",
+    sector: "Cybersecurity & DPDPA",
+    tag: "SOC & COMPLIANCE",
+    body: "Managed SOC, penetration testing, red teaming, and DPDPA compliance services in India.",
+    logo: "/logos/jaish.png",
+  },
+  {
+    name: "SLSG Infosystems",
+    sector: "IT Infra & Cloud",
+    tag: "MANAGED IT & SECURITY",
+    body: "Enterprise IT infrastructure, cloud solutions, cybersecurity, and managed services across India.",
+    logo: "/logos/slsg.png",
+    logoBg: "light",
   },
 ];
 

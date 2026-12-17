@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TechSummitTrainers — Full Logo (mark + wordmark)
+     Colors: Amber #F5A300 | Dark #0F1420 | Green #00C896
+     Font: Plus Jakarta Sans 700 (install from Google Fonts before opening in Illustrator,
+           then Type > Create Outlines to convert text to paths for full portability)
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 96" width="520" height="96">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- ── Logo Mark (96 × 96) ── -->
+  <!-- Amber rounded square background -->
+  <rect width="96" height="96" rx="21" fill="#F5A300"/>
+  <!-- Mountain / chart path -->
+  <path d="M19 69 L35 33 L47 47 L61 25 L77 69 Z"
+        fill="#0F1420" stroke="#0F1420" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Green accent bar -->
+  <rect x="40" y="76" width="16" height="4" rx="2" fill="#00C896"/>
+
+  <!-- ── Wordmark ── -->
+  <text x="112" y="62"
+        font-family="'Plus Jakarta Sans', 'Inter', Arial, sans-serif"
+        font-weight="700"
+        font-size="38"
+        letter-spacing="-0.38"
+        fill="#0F1420">TechSummitTrainers</text>
+</svg>

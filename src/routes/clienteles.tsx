@@ -13,7 +13,7 @@ export const Route = createFileRoute("/clienteles")({
       {
         name: "description",
         content:
-          "KloudEra serves leading financial, stock advisory, IT, construction, entertainment and educational organizations including IndiaCapital, gleeds, StatusNeo, SIT Pune, PVR and Univest.",
+          "KloudEra serves leading finance, cybersecurity, IT infrastructure, EdTech, construction and entertainment enterprises including IndiaCapital, gleeds, StatusNeo, SIT Pune, PVR, Univest, Cybernara, PrimisPro and more.",
       },
       { property: "og:title", content: "KloudEra Clienteles" },
       {
@@ -46,11 +46,21 @@ function Clienteles() {
               <GlassCard className="group h-full min-h-64 p-6 transition-transform duration-300 hover:-translate-y-1">
                 <div className="glass-strong grid h-24 place-items-center rounded-2xl p-4">
                   {c.logo ? (
-                    <Logo
-                      src={c.logo}
-                      name={c.name}
-                      className="max-h-13 max-w-[155px] rounded-xl"
-                    />
+                    c.logoBg === "light" ? (
+                      <div className="grid h-16 w-full max-w-[175px] place-items-center rounded-xl bg-white/95 px-3.5 py-2 shadow-sm">
+                        <Logo
+                          src={c.logo}
+                          name={c.name}
+                          className="max-h-11 max-w-[145px]"
+                        />
+                      </div>
+                    ) : (
+                      <Logo
+                        src={c.logo}
+                        name={c.name}
+                        className="max-h-13 max-w-[155px] rounded-xl"
+                      />
+                    )
                   ) : (
                     <span className="text-aurora text-center text-xl font-bold tracking-tight">
                       {c.name}

@@ -333,18 +333,29 @@ function Home() {
       >
         <div className="glass overflow-hidden rounded-[2rem] py-8">
           <div className="animate-marquee relative z-[2] flex w-max gap-4">
-            {[...clienteles, ...clienteles, ...clienteles, ...clienteles].map((c, i) => (
+            {[...clienteles, ...clienteles].map((c, i) => (
               <div
                 key={`${c.name}-${i}`}
-                className="glass-strong flex h-28 w-56 shrink-0 flex-col items-center justify-center gap-3 rounded-2xl p-5"
+                className="glass-strong flex h-28 w-56 shrink-0 flex-col items-center justify-center gap-2.5 rounded-2xl px-4 py-3"
               >
                 {c.logo ? (
-                  <img
-                    src={c.logo}
-                    alt={`${c.name} logo`}
-                    loading="lazy"
-                    className="max-h-11 max-w-[150px] w-auto rounded-lg object-contain"
-                  />
+                  c.logoBg === "light" ? (
+                    <div className="grid h-12 w-full max-w-[165px] place-items-center rounded-xl bg-white/95 px-3 py-1.5 shadow-sm">
+                      <img
+                        src={c.logo}
+                        alt={`${c.name} logo`}
+                        loading="lazy"
+                        className="max-h-9 max-w-[140px] w-auto object-contain"
+                      />
+                    </div>
+                  ) : (
+                    <img
+                      src={c.logo}
+                      alt={`${c.name} logo`}
+                      loading="lazy"
+                      className="max-h-11 max-w-[155px] w-auto rounded-lg object-contain"
+                    />
+                  )
                 ) : (
                   <span className="text-aurora text-base font-bold tracking-wide">{c.name}</span>
                 )}
